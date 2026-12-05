@@ -1,31 +1,31 @@
 {
-  "resumo": "O Nubank segue forte: a base de clientes chegou a 131 milhões em 2025 e o lucro líquido subiu para US$ 2,87 bi, com margem de 18,2%. O Índice de Basileia de 16,57% está bem acima do mínimo de 10,5%, mas caiu em relação aos 18,08% de um ano antes. Na bolsa, o desempenho recente é fraco, com queda de 30,3% no último ano.",
+  "resumo": "O Nubank está bem: teve lucro de US$ 2,87 bi em 2025 (ante US$ 1,97 bi), receita 37% maior e margem líquida de 18,2%. Ainda assim, o crescimento de clientes desacelerou e a folga de capital caiu, e a ação teve queda de 32,1% no ano.",
   "areas": {
     "crescimento": {
       "status": "bom",
-      "motivo": "Clientes subiram de 114,2 mi para 131 mi em 2025 (+14,7%), embora abaixo do ritmo de 21,6% do ano anterior."
+      "motivo": "131 milhões de clientes, 83,4% ativos, mas o crescimento caiu de 21,6% para 14,7% em 2025."
     },
     "rentabilidade": {
       "status": "bom",
-      "motivo": "Receita cresceu 37% e o lucro foi de US$ 1,97 bi para US$ 2,87 bi, com margem líquida de 18,2%."
+      "motivo": "Lucro subiu 46% e a margem líquida foi de 17,1% para 18,2%, com receita por cliente ativo de US$ 13,30 contra custo de US$ 0,80."
     },
     "capital": {
       "status": "atencao",
-      "motivo": "Basileia de 16,57% tem folga de 6,07 p.p. sobre o mínimo de 10,5%, mas caiu de 18,08% no ano anterior."
+      "motivo": "Basileia de 16,57%, acima do mínimo de 10,5%, mas a folga encolheu de 18,08% para 16,57% com o crédito crescendo 58%."
     },
     "mercado": {
       "status": "atencao",
-      "motivo": "Ação NU caiu 30,3% em 1 ano, enquanto ITUB caiu 7,3%; no período total de 2022 a 2026, NU subiu 153,9% contra 41,2% do ITUB."
+      "motivo": "No ano, NU caiu 32,1%, pior que ITUB (-8,6%). Em todo o período desde 2022, NU subiu 150,3%, acima de ITUB (41,8%) e BBD (-32,6%)."
     },
     "clientes": {
       "status": "bom",
-      "motivo": "Reclamações procedentes do NU caem para 10,68 por milhão de clientes, bem abaixo de ITUB (43,2) e BBD (57,23)."
+      "motivo": "10,68 reclamações procedentes por milhão de clientes, menos que ITUB (43,2) e BBD (57,23), mas segurança e fraude somam 40,9% dos temas."
     }
   },
-  "conselho": "Priorizar a segurança contra fraudes, principal tema de reclamações (40,9%), e manter o crescimento do crédito com controle do risco e do capital.",
-  "gerado_em": "2026-12-04T10:49:11Z",
+  "conselho": "Priorizar a segurança contra fraudes, que é o tema de maior reclamação, e manter a folga de capital conforme o crédito cresce, sem perder a rentabilidade atual.",
+  "gerado_em": "2026-12-05T03:04:03Z",
   "modelo": "claude-haiku-5-5",
-  "dados_ate": "2026-12-04 10:49:07 UTC",
-  "indicadores_hash": "e631fd922594f08c",
+  "dados_ate": "2026-12-05 03:03:55 UTC",
+  "indicadores_hash": "dd53dfe65942ab20",
   "aviso": "Análise automática gerada por IA a partir dos dados do dashboard, para fins educacionais. Não é recomendação de investimento."
 }
