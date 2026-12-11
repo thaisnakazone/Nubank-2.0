@@ -3,61 +3,61 @@
     {
       "id": "esta_bem",
       "pergunta": "O Nubank está bem?",
-      "resposta": "Em 2025 o Nubank teve 131 milhões de clientes, receita de US$ 15,77 bilhões (+37%) e lucro de US$ 2,87 bilhões, com margem de 18,2%. Os pontos de atenção são a folga de capital, que caiu, e a ação, com queda de 21,9% em 1 ano."
+      "resposta": "Pelos dados do dashboard, sim, o Nubank está numa posição forte. Em 2025 tinha 131 milhões de clientes, receita de US$ 15,77 bi (alta de 37%) e lucro de US$ 2,87 bi, com margem líquida de 18,2%. Os pontos de atenção são a desaceleração do crescimento de clientes e a queda do índice de Basileia, de 18,08% para 16,57%."
     },
     {
       "id": "lucro_prejuizo",
       "pergunta": "O Nubank dá lucro ou prejuízo? Quanto?",
-      "resposta": "O Nubank teve lucro em 2025: US$ 2,87 bilhões, acima dos US$ 1,97 bilhões de 2024. Em 2021 e 2022 houve prejuízo (US$ -0,17 bilhão e US$ -0,36 bilhão)."
+      "resposta": "O Nubank teve lucro em 2025: US$ 2,87 bi, contra US$ 1,97 bi em 2024, um aumento de cerca de 46%. A margem líquida foi de 18,2% em 2025, ante 17,1% em 2024."
     },
     {
       "id": "quando_lucro",
       "pergunta": "Quando o Nubank começou a dar lucro?",
-      "resposta": "O Nubank começou a dar lucro em 2023, com lucro líquido de US$ 1,03 bilhão. Antes disso, nos anos de 2021 e 2022, o resultado foi prejuízo."
+      "resposta": "O Nubank começou a dar lucro em 2023, com US$ 1,03 bi. Em 2021 e 2022 ele teve prejuízo, de US$ 0,17 bi e US$ 0,36 bi, respectivamente."
     },
     {
       "id": "por_que_lucro",
       "pergunta": "Por que o lucro cresceu?",
-      "resposta": "O lucro cresceu porque a receita subiu 37% para US$ 15,77 bilhões e a margem líquida foi de 17,1% para 18,2%. Cada cliente ativo gera cerca de US$ 13,30 de receita por mês contra um custo de US$ 0,80. A carteira de crédito também cresceu 58%, chegando a US$ 32,7 bilhões."
+      "resposta": "O lucro cresceu porque a receita subiu muito mais rápido que os custos: a receita foi de US$ 11,52 bi em 2024 para US$ 15,77 bi em 2025. Por cliente ativo, a receita mensal foi de US$ 13,30, contra custo mensal de US$ 0,80. Além disso, a carteira de crédito cresceu 58% no ano, chegando a US$ 32,7 bi."
     },
     {
       "id": "crescimento",
       "pergunta": "O Nubank ainda está crescendo?",
-      "resposta": "Sim, mas em ritmo menor em clientes: o número de clientes cresceu 14,7% em 2025, ante 21,6% no ano anterior, chegando a 131 milhões. A receita continuou forte, com alta de 37% no mesmo ano."
+      "resposta": "Sim, mas em ritmo mais lento. Os clientes cresceram 14,7% em 2025, abaixo dos 21,6% de 2024, chegando a 131 milhões. Já a receita cresceu 37% no ano."
     },
     {
       "id": "capital",
       "pergunta": "O capital do Nubank é suficiente?",
-      "resposta": "Sim, o capital está acima do mínimo. O Índice de Basileia foi de 16,57% em 31/12/2025, contra exigência de 10,5%, com folga de 6,07 pontos percentuais. Porém, um ano antes estava em 18,08%, então a folga diminuiu, enquanto os ativos ponderados por risco cresceram 38,1%."
+      "resposta": "Sim, pelos dados disponíveis. Em 31/12/2025, o índice de Basileia era de 16,57%, acima do mínimo exigido de 10,5%, com folga de 6,07 pontos percentuais. O índice caiu em relação a 18,08% um ano antes, pois os ativos ponderados por risco cresceram 38,1%."
     },
     {
       "id": "acao",
       "pergunta": "Como está a ação do Nubank na bolsa?",
-      "resposta": "O dashboard mostra que a ação NU fechou em US$ 13,03 em 09/12/2026. Nos últimos 12 meses caiu 21,9%, mas subiu 7,9% no último mês e acumula alta de 172% desde 02/11/2022. Este painel é informativo e não traz recomendação de compra ou venda."
+      "resposta": "O dashboard mostra que a ação NU fechou em US$ 12,23 em 10/12/2026. Nos últimos 12 meses ela caiu 26,7%, mas no período total desde 02/11/2022 acumula alta de 155,3%. Esses dados são informativos e não constituem recomendação de compra, venda ou manutenção."
     },
     {
       "id": "reclamacoes",
       "pergunta": "Os clientes reclamam muito do Nubank?",
-      "resposta": "Não em comparação com os concorrentes. No 3º trimestre de 2026, o Nubank teve 10,68 reclamações procedentes por milhão de clientes, contra 43,2 do Itaú e 57,23 do Bradesco. Ainda assim, o número subiu em relação a 12,67 de um ano antes."
+      "resposta": "Não em comparação aos concorrentes. No 3º trimestre de 2026, o Nubank teve 10,68 reclamações procedentes por milhão de clientes, contra 43,2 do Itaú e 57,23 do Bradesco. Ainda assim, esse número subiu em relação a 12,67 de um ano antes."
     },
     {
       "id": "selic",
       "pergunta": "Como os juros (Selic) afetam o Nubank?",
-      "resposta": "O dashboard não traz dados que mostrem o efeito direto da Selic sobre o Nubank. Ele registra apenas que a Selic meta está em 13,75% ao ano desde 17/09/2026, abaixo dos 14,0% anteriores e do pico de 15,0% no período."
+      "resposta": "O dashboard não mostra o efeito direto da Selic sobre o resultado do Nubank. Ele informa que a Selic meta está em 13,75% ao ano desde 17/09/2026, abaixo dos 14,0% anteriores e do pico de 15,0% no período. Não há dados sobre como essa taxa afetou receita ou lucro."
     },
     {
       "id": "riscos",
       "pergunta": "Quais são os principais riscos do Nubank?",
-      "resposta": "Os principais riscos são fraudes e segurança, que concentram 40,9% dos principais temas de reclamação, e problemas de cadastro, com 21,9%. Também há risco de crédito, pois a carteira cresceu 58% e a folga de capital diminuiu. Na amostra do Reclame Aqui, 15 das 16 reclamações com perda financeira envolveram cobranças e juros."
+      "resposta": "Os principais riscos citados no dashboard são: segurança e fraudes, que concentram 40,9% dos temas de reclamação; a queda da folga de capital, com crescimento de 38,1% dos ativos ponderados por risco; e o crescimento acelerado da carteira de crédito, de 58% no ano. Também há a desaceleração do crescimento de clientes."
     },
     {
       "id": "melhorar",
       "pergunta": "O que o Nubank deveria fazer para melhorar?",
-      "resposta": "A empresa deveria priorizar a proteção contra fraudes, que concentra 40,9% dos temas de reclamação. Deveria também reforçar os controles de risco no crescimento da carteira de crédito e cuidar da folga de capital, que caiu de 18,08% para 16,57%."
+      "resposta": "Pelos dados, a empresa deveria priorizar a segurança contra fraudes, que concentra 40,9% dos temas de reclamação. Também deve manter a folga de capital enquanto a carteira de crédito cresce 58% no ano. O dashboard ainda aponta cadastros e cobranças e juros como áreas com reclamações relevantes."
     }
   ],
-  "gerado_em": "2026-12-10T09:57:28Z",
+  "gerado_em": "2026-12-11T11:08:57Z",
   "modelo": "claude-haiku-5-5",
-  "contexto_hash": "689a2b219833f027",
+  "contexto_hash": "6be71fd07ccdf1b8",
   "aviso": "Análise automática gerada por IA a partir dos dados do dashboard, para fins educacionais. Não é recomendação de investimento."
 }
