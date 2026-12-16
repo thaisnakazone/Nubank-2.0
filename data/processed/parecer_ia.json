@@ -1,31 +1,31 @@
 {
-  "resumo": "O Nubank está em boa fase operacional: chegou a 131 milhões de clientes, teve lucro de US$ 2,87 bi em 2025 (ante US$ 1,97 bi) e margem de 18,2%. Pontos de atenção são a folga de capital, que caiu de 18,08% para 16,57%, e a queda de 23,8% da ação no último ano. Com a Selic em 13,75%, o crédito exige cuidado.",
+  "resumo": "O Nubank está bem em crescimento e lucro: lucro líquido de US$ 2,87 bi em 2025 (alta de 46%) e margem de 18,2%, com 131 milhões de clientes. Os pontos de atenção são a desaceleração de clientes (14,7% ante 21,6%), a queda do Índice de Basileia (16,57% ante 18,08%) e a ação, que caiu 24,7% em 1 ano.",
   "areas": {
     "crescimento": {
       "status": "bom",
-      "motivo": "Clientes subiram para 131 milhões (+14,7% em 2025), embora o ritmo tenha desacelerado em relação a 21,6% no ano anterior."
+      "motivo": "131 milhões de clientes, alta de 14,7% em 2025, com 83,4% de clientes ativos; o ritmo caiu em relação a 21,6% do ano anterior."
     },
     "rentabilidade": {
       "status": "bom",
-      "motivo": "Receita de US$ 15,77 bi (+37%), lucro de US$ 2,87 bi e margem líquida subindo de 17,1% para 18,2%."
+      "motivo": "Lucro de US$ 2,87 bi (ante US$ 1,97 bi) e margem líquida de 18,2%, com receita crescendo 37%."
     },
     "capital": {
       "status": "atencao",
-      "motivo": "Basileia de 16,57% está 6,07 pp acima do mínimo de 10,5%, mas caiu ante 18,08% um ano antes, com ativos de risco +38,1%."
+      "motivo": "Basileia de 16,57%, acima do mínimo de 10,5% (folga de 6,07 pp), mas abaixo de 18,08% de um ano antes."
     },
     "mercado": {
       "status": "atencao",
-      "motivo": "Ação caiu 23,8% em 1 ano, enquanto Itaú caiu 9,3% e Bradesco 32,6%; desde 2022, NU subiu 164,9% contra 29,9% do Itaú."
+      "motivo": "Ação caiu 24,7% em 1 ano, pior que Itaú (-10,5%) e Bradesco (-33,4%) no mesmo período; desde 2022, sobe 161,8%, bem acima de Itaú (28,2%)."
     },
     "clientes": {
       "status": "bom",
-      "motivo": "Reclamações procedentes caíram para 10,68 por milhão de clientes, abaixo de Itaú (43,2) e Bradesco (57,23); segurança e fraude lideram os temas."
+      "motivo": "Reclamações procedentes de 10,68 por milhão de clientes, menos que Itaú (43,2) e Bradesco (57,23) e abaixo de 12,67 há um ano."
     }
   },
-  "conselho": "A empresa deve priorizar segurança e prevenção a fraudes, que concentram 40,9% dos temas recorrentes, e manter a basileia com folga enquanto o crédito cresce rápido.",
-  "gerado_em": "2026-12-15T15:42:06Z",
+  "conselho": "Priorizar segurança e prevenção de fraudes, que concentram 40,9% dos temas recorrentes, e planejar o capital para o crescimento de ativos de risco (+38,1%) sem reduzir a folga acima de 10,5%.",
+  "gerado_em": "2026-12-16T09:38:00Z",
   "modelo": "claude-haiku-5-5",
-  "dados_ate": "2026-12-15 15:41:57 UTC",
-  "indicadores_hash": "c3829dd461c1d698",
+  "dados_ate": "2026-12-16 09:37:52 UTC",
+  "indicadores_hash": "2f9fe4b290fe71ba",
   "aviso": "Análise automática gerada por IA a partir dos dados do dashboard, para fins educacionais. Não é recomendação de investimento."
 }
