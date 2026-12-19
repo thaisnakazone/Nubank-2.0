@@ -1,31 +1,31 @@
 {
-  "resumo": "O Nubank está em bom momento: a receita cresceu 37% em 2025, o lucro chegou a US$ 2,87 bi (contra US$ 1,97 bi) e a margem líquida subiu para 18,2%. O capital segue acima do mínimo exigido, mas o crescimento de clientes desacelerou e a ação teve queda de 20,3% no último ano.",
+  "resumo": "O Nubank segue forte em lucro e receita: o lucro líquido subiu de US$ 1,97 bi para US$ 2,87 bi em 2025, com margem de 18,2%. O crescimento de clientes, porém, desacelerou (14,7% contra 21,6% no ano anterior), e a folga de capital caiu de 18,08% para 16,57%.",
   "areas": {
     "crescimento": {
       "status": "atencao",
-      "motivo": "Clientes somam 131 milhões, mas o crescimento caiu de 21,6% para 14,7% no ano."
+      "motivo": "Chegou a 131 milhões de clientes, mas o ritmo caiu de 21,6% para 14,7% em um ano."
     },
     "rentabilidade": {
       "status": "bom",
-      "motivo": "Lucro líquido subiu cerca de 46% e a margem líquida avançou de 17,1% para 18,2%."
+      "motivo": "Receita cresceu 37% e o lucro líquido chegou a US$ 2,87 bi, com margem de 18,2%."
     },
     "capital": {
-      "status": "bom",
-      "motivo": "Índice de Basileia de 16,57% fica 6,07 pontos acima do mínimo de 10,5%, mas caiu de 18,08% no ano anterior."
+      "status": "atencao",
+      "motivo": "Basileia de 16,57% está 6,07 pp acima do mínimo de 10,5%, mas caiu em relação a 18,08% um ano antes."
     },
     "mercado": {
       "status": "atencao",
-      "motivo": "Ação subiu 163,9% desde 2022, mas caiu 20,3% em 1 ano, enquanto ITUB subiu 32,9% no período total."
+      "motivo": "Ação subiu 166,4% desde 2022, mas caiu 21,6% no último ano, pior que o Itaú (-2,5%)."
     },
     "clientes": {
       "status": "bom",
-      "motivo": "Reclamações procedentes somam 10,68 por milhão de clientes, bem abaixo de ITUB (43,2) e BBD (57,23)."
+      "motivo": "Reclamações procedentes somam 10,68 por milhão de clientes, bem abaixo de Itaú (43,2) e Bradesco (57,23)."
     }
   },
-  "conselho": "A empresa deveria priorizar a prevenção de fraudes e a segurança, que concentram 40,9% dos temas de reclamação, e manter a folga de capital enquanto a carteira de crédito cresce 58%.",
-  "gerado_em": "2026-12-18T00:59:11Z",
+  "conselho": "Priorizar a expansão da carteira de crédito com controle de risco, reforçar a segurança contra fraudes (principal tema de reclamações) e recompor a folga de capital conforme o crédito cresce.",
+  "gerado_em": "2026-12-19T00:53:09Z",
   "modelo": "claude-haiku-5-5",
-  "dados_ate": "2026-12-18 00:59:05 UTC",
-  "indicadores_hash": "32caa8df0218ee3f",
+  "dados_ate": "2026-12-19 00:53:02 UTC",
+  "indicadores_hash": "24a8e0588665066f",
   "aviso": "Análise automática gerada por IA a partir dos dados do dashboard, para fins educacionais. Não é recomendação de investimento."
 }

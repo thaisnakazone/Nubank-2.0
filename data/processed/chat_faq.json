@@ -3,61 +3,61 @@
     {
       "id": "esta_bem",
       "pergunta": "O Nubank está bem?",
-      "resposta": "Sim, os dados indicam um bom momento: em 2025 a receita chegou a US$ 15,77 bi (alta de 37%), o lucro foi de US$ 2,87 bi (ante US$ 1,97 bi em 2024) e a margem líquida subiu para 18,2%. Pontos de atenção são o crescimento de clientes, que desacelerou para 14,7% (ante 21,6%), e a queda de 20,3% da ação em 1 ano."
+      "resposta": "Sim, os dados mostram um cenário forte em lucro e receita: em 2025 o lucro líquido foi de US$ 2,87 bi, contra US$ 1,97 bi em 2024, com margem de 18,2%. A receita chegou a US$ 15,77 bi (+37%). Há pontos de atenção, como a desaceleração de clientes (14,7% contra 21,6%) e a queda da folga de capital (de 18,08% para 16,57%)."
     },
     {
       "id": "lucro_prejuizo",
       "pergunta": "O Nubank dá lucro ou prejuízo? Quanto?",
-      "resposta": "O Nubank teve lucro em 2025: US$ 2,87 bi de lucro líquido. Em 2024 o lucro foi de US$ 1,97 bi e em 2023 foi de US$ 1,03 bi. Em 2021 e 2022 houve prejuízo, de US$ 0,17 bi e US$ 0,36 bi."
+      "resposta": "Em 2025 o Nubank teve lucro líquido de US$ 2,87 bi. Nos anos anteriores, o histórico mostra prejuízo em 2021 (US$ -0,17 bi) e 2022 (US$ -0,36 bi), e lucro desde 2023."
     },
     {
       "id": "quando_lucro",
       "pergunta": "Quando o Nubank começou a dar lucro?",
-      "resposta": "O Nubank passou a dar lucro em 2023, com US$ 1,03 bi. Antes disso, teve prejuízos em 2021 (US$ 0,17 bi) e 2022 (US$ 0,36 bi)."
+      "resposta": "O Nubank começou a dar lucro em 2023, com lucro líquido de US$ 1,03 bi. Antes disso, teve prejuízo em 2021 e 2022. Desde então o lucro vem crescendo, chegando a US$ 2,87 bi em 2025."
     },
     {
       "id": "por_que_lucro",
       "pergunta": "Por que o lucro cresceu?",
-      "resposta": "O lucro cresceu porque a receita subiu mais rápido: de US$ 11,52 bi em 2024 para US$ 15,77 bi em 2025 (alta de 37%). A receita média mensal por cliente ativo foi de US$ 13,30, enquanto o custo mensal por cliente foi de US$ 0,80. A carteira de crédito também cresceu 58% no ano, chegando a US$ 32,7 bi."
+      "resposta": "O lucro cresceu porque a receita subiu 37% em 2025, para US$ 15,77 bi, e a base de clientes chegou a 131 milhões. A receita mensal por cliente ativo foi de US$ 13,30, contra custo de US$ 0,80, o que elevou a margem líquida para 18,2% (17,1% em 2024). A carteira de crédito também cresceu 58% no ano, para US$ 32,7 bi."
     },
     {
       "id": "crescimento",
       "pergunta": "O Nubank ainda está crescendo?",
-      "resposta": "Sim, mas em ritmo menor. Os clientes chegaram a 131,0 milhões em 2025, alta de 14,7%, abaixo dos 21,6% do ano anterior. A taxa de atividade é de 83,4%. Já a carteira de crédito cresceu 58% no ano."
+      "resposta": "Sim, mas em ritmo mais lento. Os clientes chegaram a 131 milhões em 2025, com crescimento de 14,7%, abaixo dos 21,6% do ano anterior. A taxa de atividade é de 83,4%. Já a receita e a carteira de crédito seguiram crescendo fortemente."
     },
     {
       "id": "capital",
       "pergunta": "O capital do Nubank é suficiente?",
-      "resposta": "Sim, segundo os dados. Em 31/12/2025 o Índice de Basileia era de 16,57%, acima do mínimo exigido de 10,5%, com folga de 6,07 pontos percentuais. Ainda assim, o índice caiu em relação a 18,08% de um ano antes, pois os ativos ponderados por risco cresceram 38,1%."
+      "resposta": "Sim, por enquanto. O Índice de Basileia foi de 16,57% em 31/12/2025, acima do mínimo exigido de 10,5%, com folga de 6,07 pontos percentuais. Porém, a folga caiu em relação a 18,08% de um ano antes, pois os ativos ponderados por risco cresceram 38,1%."
     },
     {
       "id": "acao",
       "pergunta": "Como está a ação do Nubank na bolsa?",
-      "resposta": "Os dados do dashboard mostram que a ação (NU) fechou em US$ 12,64 em 17/12/2026. Nos últimos 12 meses caiu 20,3%, nos últimos 6 meses caiu 1,2% e no último mês subiu 4,6%. Desde 02/11/2022 a variação total é de +163,9%. Este dashboard não traz recomendação de compra ou venda."
+      "resposta": "Não posso avaliar ou recomendar a ação. Os dados mostram que o NU fechou em US$ 12,76 em 18/12/2026, com alta de 8,0% no mês, queda de 21,6% em 1 ano e alta de 166,4% desde 02/11/2022. Para comparação, ITUB fechou em US$ 6,73 e BBD em US$ 2,47."
     },
     {
       "id": "reclamacoes",
       "pergunta": "Os clientes reclamam muito do Nubank?",
-      "resposta": "Os dados mostram que o Nubank tem menos reclamações procedentes por milhão de clientes que Itaú e Bradesco: 10,68 no 3º trimestre de 2026, contra 43,2 do Itaú e 57,23 do Bradesco. Isso é melhor que os 12,67 do próprio Nubank um ano antes. Os temas mais citados são segurança e fraude (40,9%)."
+      "resposta": "Os dados mostram que o Nubank tem menos reclamações procedentes que os concorrentes: 10,68 por milhão de clientes no 3º trimestre de 2026, contra 43,2 do Itaú e 57,23 do Bradesco. Mesmo assim, subiu em relação a 12,67 de um ano antes. Os temas mais citados são segurança e fraude (40,9%), cadastros (21,9%) e conta (12,0%)."
     },
     {
       "id": "selic",
       "pergunta": "Como os juros (Selic) afetam o Nubank?",
-      "resposta": "O dashboard traz a Selic meta em 13,75% ao ano desde 17/09/2026, abaixo dos 14,0% anteriores e do pico de 15,0% no período. O dashboard não mostra o efeito direto da Selic sobre o lucro ou a carteira do Nubank, então não é possível medir esse impacto com estes dados."
+      "resposta": "O dashboard não traz uma análise direta do efeito da Selic sobre o lucro ou a carteira do Nubank. Ele informa que a Selic meta está em 13,75% ao ano desde 17/09/2026, antes de 14,0%, e que o pico do período foi de 15,0%. Não há dados suficientes aqui para medir o impacto no banco."
     },
     {
       "id": "riscos",
       "pergunta": "Quais são os principais riscos do Nubank?",
-      "resposta": "Os dados apontam alguns riscos: segurança e fraude, que concentram 40,9% dos temas de reclamação; cadastros, com 21,9%; e a queda do Índice de Basileia de 18,08% para 16,57% em um ano, com ativos de risco crescendo 38,1%. Também há a desaceleração de clientes, de 21,6% para 14,7%. O dashboard não traz uma lista completa de riscos."
+      "resposta": "Os principais riscos apontados pelos dados são: fraudes e segurança, que concentram 40,9% dos temas de reclamação; a queda da folga de capital, de 18,08% para 16,57%, com ativos de risco crescendo 38,1%; e a desaceleração de clientes, de 21,6% para 14,7%. Também há a queda de 21,6% da ação em 1 ano."
     },
     {
       "id": "melhorar",
       "pergunta": "O que o Nubank deveria fazer para melhorar?",
-      "resposta": "Segundo o dashboard, o Nubank deveria priorizar a prevenção de fraudes e a segurança, que concentram 40,9% dos temas de reclamação. Também deveria manter a folga de capital, já que a carteira de crédito cresceu 58% e o Índice de Basileia caiu para 16,57%. A recomendação é uma leitura dos dados, não um conselho de investimento."
+      "resposta": "O Nubank deveria priorizar a expansão da carteira de crédito com controle de risco, já que o crédito cresceu 58%. Também deve reforçar a segurança contra fraudes, principal tema de reclamações. Por fim, deve recompor a folga de capital, que caiu de 18,08% para 16,57%, conforme o crédito cresce."
     }
   ],
-  "gerado_em": "2026-12-18T00:59:20Z",
+  "gerado_em": "2026-12-19T00:53:20Z",
   "modelo": "claude-haiku-5-5",
-  "contexto_hash": "ec6638cd0873af50",
+  "contexto_hash": "28c2a8d72d412f28",
   "aviso": "Análise automática gerada por IA a partir dos dados do dashboard, para fins educacionais. Não é recomendação de investimento."
 }
