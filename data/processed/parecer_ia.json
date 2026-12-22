@@ -1,31 +1,31 @@
 {
-  "resumo": "O Nubank segue forte em lucro e receita: o lucro líquido subiu de US$ 1,97 bi para US$ 2,87 bi em 2025, com margem de 18,2%. O crescimento de clientes, porém, desacelerou (14,7% contra 21,6% no ano anterior), e a folga de capital caiu de 18,08% para 16,57%.",
+  "resumo": "O Nubank segue forte: lucro de US$ 2,87 bi em 2025, alta de 46% sobre o ano anterior, e margem líquida de 18,2%. A base chegou a 131 milhões de clientes e o índice de Basileia (16,57%) está acima do mínimo de 10,5%. O ponto de atenção é a queda da folga de capital e o crescimento mais lento de clientes.",
   "areas": {
     "crescimento": {
-      "status": "atencao",
-      "motivo": "Chegou a 131 milhões de clientes, mas o ritmo caiu de 21,6% para 14,7% em um ano."
+      "status": "bom",
+      "motivo": "131 milhões de clientes, com alta de 14,7% em 2025, embora abaixo dos 21,6% do ano anterior."
     },
     "rentabilidade": {
       "status": "bom",
-      "motivo": "Receita cresceu 37% e o lucro líquido chegou a US$ 2,87 bi, com margem de 18,2%."
+      "motivo": "Lucro líquido subiu de US$ 1,97 bi para US$ 2,87 bi, e a margem líquida foi de 17,1% para 18,2%."
     },
     "capital": {
       "status": "atencao",
-      "motivo": "Basileia de 16,57% está 6,07 pp acima do mínimo de 10,5%, mas caiu em relação a 18,08% um ano antes."
+      "motivo": "Basileia de 16,57% tem folga de 6,07 pontos sobre o mínimo, mas caiu de 18,08% em um ano."
     },
     "mercado": {
       "status": "atencao",
-      "motivo": "Ação subiu 166,4% desde 2022, mas caiu 21,6% no último ano, pior que o Itaú (-2,5%)."
+      "motivo": "Ação subiu 168,7% no período total, acima de Itaú (36,5%), mas caiu 21,2% em 1 ano, enquanto Itaú caiu 0,3%."
     },
     "clientes": {
       "status": "bom",
-      "motivo": "Reclamações procedentes somam 10,68 por milhão de clientes, bem abaixo de Itaú (43,2) e Bradesco (57,23)."
+      "motivo": "Reclamações procedentes caíram para 10,68 por milhão de clientes, bem abaixo de Itaú (43,2) e Bradesco (57,23)."
     }
   },
-  "conselho": "Priorizar a expansão da carteira de crédito com controle de risco, reforçar a segurança contra fraudes (principal tema de reclamações) e recompor a folga de capital conforme o crédito cresce.",
-  "gerado_em": "2026-12-19T00:53:09Z",
+  "conselho": "Priorizar segurança e fraude, que lidera os temas de reclamação (40,9%), e manter a folga de capital enquanto a carteira de crédito cresce 58% no ano.",
+  "gerado_em": "2026-12-22T02:51:41Z",
   "modelo": "claude-haiku-5-5",
-  "dados_ate": "2026-12-19 00:53:02 UTC",
-  "indicadores_hash": "24a8e0588665066f",
+  "dados_ate": "2026-12-22 02:51:33 UTC",
+  "indicadores_hash": "763379b37cbca7c2",
   "aviso": "Análise automática gerada por IA a partir dos dados do dashboard, para fins educacionais. Não é recomendação de investimento."
 }
