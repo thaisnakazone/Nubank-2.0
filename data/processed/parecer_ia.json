@@ -1,31 +1,31 @@
 {
-  "resumo": "O Nubank segue forte: lucro de US$ 2,87 bi em 2025, alta de 46% sobre o ano anterior, e margem líquida de 18,2%. A base chegou a 131 milhões de clientes e o índice de Basileia (16,57%) está acima do mínimo de 10,5%. O ponto de atenção é a queda da folga de capital e o crescimento mais lento de clientes.",
+  "resumo": "O Nubank está bem no operacional: teve 131 milhões de clientes em 2025, lucro de US$ 2,87 bi (ante US$ 1,97 bi) e margem líquida de 18,2%. Os pontos de atenção são a desaceleração do crescimento de clientes e a queda do índice de Basileia, que continua acima do mínimo de 10,5%.",
   "areas": {
     "crescimento": {
       "status": "bom",
-      "motivo": "131 milhões de clientes, com alta de 14,7% em 2025, embora abaixo dos 21,6% do ano anterior."
+      "motivo": "131 milhões de clientes, alta de 14,7% em 2025, mas desacelerou ante os 21,6% do ano anterior."
     },
     "rentabilidade": {
       "status": "bom",
-      "motivo": "Lucro líquido subiu de US$ 1,97 bi para US$ 2,87 bi, e a margem líquida foi de 17,1% para 18,2%."
+      "motivo": "Receita subiu 37% e a margem líquida foi de 18,2%, acima dos 17,1% do ano anterior, com lucro em 2023, 2024 e 2025."
     },
     "capital": {
       "status": "atencao",
-      "motivo": "Basileia de 16,57% tem folga de 6,07 pontos sobre o mínimo, mas caiu de 18,08% em um ano."
+      "motivo": "Basileia de 16,57%, com folga de 6,07 pp sobre o mínimo de 10,5%, mas abaixo dos 18,08% de um ano antes."
     },
     "mercado": {
       "status": "atencao",
-      "motivo": "Ação subiu 168,7% no período total, acima de Itaú (36,5%), mas caiu 21,2% em 1 ano, enquanto Itaú caiu 0,3%."
+      "motivo": "NU caiu 21,1% em 1 ano, mas subiu 173,9% desde 2022, contra 35,7% do Itaú e queda de 33,2% do Bradesco."
     },
     "clientes": {
       "status": "bom",
-      "motivo": "Reclamações procedentes caíram para 10,68 por milhão de clientes, bem abaixo de Itaú (43,2) e Bradesco (57,23)."
+      "motivo": "10,68 reclamações procedentes por milhão de clientes, bem abaixo de Itaú (43,2) e Bradesco (57,23), mas segurança e fraude somam 40,9% dos temas."
     }
   },
-  "conselho": "Priorizar segurança e fraude, que lidera os temas de reclamação (40,9%), e manter a folga de capital enquanto a carteira de crédito cresce 58% no ano.",
-  "gerado_em": "2026-12-22T02:51:41Z",
+  "conselho": "Priorizar a segurança contra fraudes, que concentra 40,9% dos temas de reclamação, e reforçar o capital, já que os ativos de risco cresceram 38,1% e o Basileia caiu de 18,08% para 16,57%.",
+  "gerado_em": "2026-12-23T01:43:59Z",
   "modelo": "claude-haiku-5-5",
-  "dados_ate": "2026-12-22 02:51:33 UTC",
-  "indicadores_hash": "763379b37cbca7c2",
+  "dados_ate": "2026-12-23 01:43:52 UTC",
+  "indicadores_hash": "abf34729187ba980",
   "aviso": "Análise automática gerada por IA a partir dos dados do dashboard, para fins educacionais. Não é recomendação de investimento."
 }
