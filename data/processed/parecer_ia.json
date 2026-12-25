@@ -1,31 +1,31 @@
 {
-  "resumo": "O Nubank está bem no lucro e na rentabilidade: o lucro líquido subiu de US$ 1,97 bi para US$ 2,87 bi em 2025, com margem de 18,2%. O crescimento de clientes desacelerou (14,7% contra 21,6%) e a ação caiu 21% no último ano, embora tenha subido 176,4% desde 2022. A folga de capital segue confortável, com Basileia de 16,57% contra mínimo de 10,5%.",
+  "resumo": "O Nubank segue forte: lucro subiu de US$ 1,97 bi para US$ 2,87 bi em 2025 e a margem líquida chegou a 18,2%. Ainda assim, o crescimento de clientes desacelerou (14,7% contra 21,6% no ano anterior) e a folga de capital caiu. Por isso, a empresa está bem, mas com pontos de atenção.",
   "areas": {
     "crescimento": {
       "status": "atencao",
-      "motivo": "Já são 131 milhões de clientes, mas o crescimento caiu de 21,6% para 14,7% no ano."
+      "motivo": "Chegou a 131 milhões de clientes, mas o ritmo caiu de 21,6% para 14,7% em um ano."
     },
     "rentabilidade": {
       "status": "bom",
-      "motivo": "Lucro de US$ 2,87 bi, alta de 46% sobre 2024, e margem líquida subindo de 17,1% para 18,2%."
+      "motivo": "Receita cresceu 37% e o lucro líquido subiu para US$ 2,87 bi, com margem de 18,2%."
     },
     "capital": {
-      "status": "bom",
-      "motivo": "Basileia de 16,57%, com folga de 6,07 pontos acima do mínimo de 10,5%, embora tenha caído de 18,08%."
+      "status": "atencao",
+      "motivo": "Basileia de 16,57% está acima do mínimo de 10,5%, mas caiu de 18,08% em um ano."
     },
     "mercado": {
       "status": "atencao",
-      "motivo": "Ação caiu 21% em 1 ano, pior que Itaú (-1,7%), mas subiu 176,4% desde 2022, bem acima de Itaú (37,5%) e Bradesco (-32,6%)."
+      "motivo": "Em 1 ano a ação caiu 19,9%, pior que Itaú (-1,4%); em todo o período subiu 180%, contra 38,1% do Itaú."
     },
     "clientes": {
-      "status": "bom",
-      "motivo": "10,68 reclamações procedentes por milhão de clientes, bem abaixo de Itaú (43,2) e Bradesco (57,23); segurança e fraude lideram os temas."
+      "status": "atencao",
+      "motivo": "Reclamações procedentes são as menores entre os três, mas segurança e fraude somam 40,9% dos temas."
     }
   },
-  "conselho": "Priorizar segurança e prevenção de fraudes, tema de 40,9% das queixas, para manter a confiança dos clientes enquanto o crescimento de novos clientes desacelera.",
-  "gerado_em": "2026-12-24T01:51:45Z",
+  "conselho": "Priorizar a segurança contra fraudes, tema de maior peso nas queixas, e manter o capital com folga conforme os ativos de risco crescem, sem perder a qualidade do atendimento.",
+  "gerado_em": "2026-12-25T01:45:35Z",
   "modelo": "claude-haiku-5-5",
-  "dados_ate": "2026-12-24 01:51:37 UTC",
-  "indicadores_hash": "b41621127bd4aa50",
+  "dados_ate": "2026-12-25 01:45:27 UTC",
+  "indicadores_hash": "0c813bd1cb46649c",
   "aviso": "Análise automática gerada por IA a partir dos dados do dashboard, para fins educacionais. Não é recomendação de investimento."
 }

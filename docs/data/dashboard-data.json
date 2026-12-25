@@ -5,7 +5,7 @@
     "generated_from": "Twelve Data API & MongoDB Atlas + Relatórios Oficiais",
     "risk_source": "Pilar 3 · dados regulatórios locais 2021–2025",
     "market_source": "Twelve Data API via MongoDB Atlas (atualização automatizada)",
-    "updated_at": "2026-12-24 01:51:37 UTC"
+    "updated_at": "2026-12-25 01:45:27 UTC"
   },
   "headline": {
     "latest_year": 2025,
@@ -29450,6 +29450,16 @@
     },
     {
       "datetime": "2026-10-02",
+      "ticker": "ITUB",
+      "close": 8.59,
+      "high": 8.59,
+      "low": 8.19,
+      "open": 8.48,
+      "source": "Twelve Data",
+      "volume": 44951900.0
+    },
+    {
+      "datetime": "2026-10-02",
       "ticker": "NU",
       "close": 13.43,
       "high": 13.5,
@@ -29467,16 +29477,6 @@
       "open": 3.53,
       "source": "Twelve Data",
       "volume": 48375600.0
-    },
-    {
-      "datetime": "2026-10-02",
-      "ticker": "ITUB",
-      "close": 8.59,
-      "high": 8.59,
-      "low": 8.19,
-      "open": 8.48,
-      "source": "Twelve Data",
-      "volume": 44951900.0
     },
     {
       "datetime": "2026-10-05",
@@ -29510,6 +29510,16 @@
     },
     {
       "datetime": "2026-10-06",
+      "ticker": "BBD",
+      "close": 4.51,
+      "high": 4.58,
+      "low": 4.42,
+      "open": 4.52,
+      "source": "Twelve Data",
+      "volume": 92144000.0
+    },
+    {
+      "datetime": "2026-10-06",
       "ticker": "NU",
       "close": 15.66,
       "high": 15.69,
@@ -29529,16 +29539,6 @@
       "volume": 52292500.0
     },
     {
-      "datetime": "2026-10-06",
-      "ticker": "BBD",
-      "close": 4.51,
-      "high": 4.58,
-      "low": 4.42,
-      "open": 4.52,
-      "source": "Twelve Data",
-      "volume": 92144000.0
-    },
-    {
       "datetime": "2026-10-07",
       "ticker": "NU",
       "close": 15.58,
@@ -29547,16 +29547,6 @@
       "open": 15.55,
       "source": "Twelve Data",
       "volume": 82394200.0
-    },
-    {
-      "ticker": "ITUB",
-      "datetime": "2026-10-07",
-      "close": 9.74,
-      "high": 10.16,
-      "low": 9.7,
-      "open": 10.11,
-      "source": "Twelve Data",
-      "volume": 41687400.0
     },
     {
       "datetime": "2026-10-07",
@@ -29569,14 +29559,24 @@
       "volume": 65758300.0
     },
     {
-      "datetime": "2026-10-08",
-      "ticker": "NU",
-      "close": 15.38,
-      "high": 15.79,
-      "low": 15.2,
-      "open": 15.5,
+      "ticker": "ITUB",
+      "datetime": "2026-10-07",
+      "close": 9.74,
+      "high": 10.16,
+      "low": 9.7,
+      "open": 10.11,
       "source": "Twelve Data",
-      "volume": 82430800.0
+      "volume": 41687400.0
+    },
+    {
+      "datetime": "2026-10-08",
+      "ticker": "BBD",
+      "close": 4.24,
+      "high": 4.37,
+      "low": 4.21,
+      "open": 4.27,
+      "source": "Twelve Data",
+      "volume": 74833100.0
     },
     {
       "datetime": "2026-10-08",
@@ -29590,13 +29590,13 @@
     },
     {
       "datetime": "2026-10-08",
-      "ticker": "BBD",
-      "close": 4.24,
-      "high": 4.37,
-      "low": 4.21,
-      "open": 4.27,
+      "ticker": "NU",
+      "close": 15.38,
+      "high": 15.79,
+      "low": 15.2,
+      "open": 15.5,
       "source": "Twelve Data",
-      "volume": 74833100.0
+      "volume": 82430800.0
     },
     {
       "datetime": "2026-10-09",
@@ -29660,13 +29660,13 @@
     },
     {
       "datetime": "2026-10-13",
-      "ticker": "BBD",
-      "close": 4.19,
-      "high": 4.23,
-      "low": 4.16,
-      "open": 4.19,
+      "ticker": "NU",
+      "close": 15.58,
+      "high": 15.86,
+      "low": 15.57,
+      "open": 15.85,
       "source": "Twelve Data",
-      "volume": 48466600.0
+      "volume": 60126500.0
     },
     {
       "datetime": "2026-10-13",
@@ -29680,33 +29680,13 @@
     },
     {
       "datetime": "2026-10-13",
-      "ticker": "NU",
-      "close": 15.58,
-      "high": 15.86,
-      "low": 15.57,
-      "open": 15.85,
-      "source": "Twelve Data",
-      "volume": 60126500.0
-    },
-    {
-      "datetime": "2026-10-14",
       "ticker": "BBD",
-      "close": 4.14,
-      "high": 4.19,
-      "low": 4.06,
-      "open": 4.1,
+      "close": 4.19,
+      "high": 4.23,
+      "low": 4.16,
+      "open": 4.19,
       "source": "Twelve Data",
-      "volume": 42896300.0
-    },
-    {
-      "datetime": "2026-10-14",
-      "ticker": "ITUB",
-      "close": 9.68,
-      "high": 9.77,
-      "low": 9.49,
-      "open": 9.67,
-      "source": "Twelve Data",
-      "volume": 32206900.0
+      "volume": 48466600.0
     },
     {
       "ticker": "NU",
@@ -29719,14 +29699,34 @@
       "volume": 81835800.0
     },
     {
-      "datetime": "2026-10-15",
-      "ticker": "BBD",
-      "close": 4.03,
-      "high": 4.14,
-      "low": 3.98,
-      "open": 4.02,
+      "datetime": "2026-10-14",
+      "ticker": "ITUB",
+      "close": 9.68,
+      "high": 9.77,
+      "low": 9.49,
+      "open": 9.67,
       "source": "Twelve Data",
-      "volume": 41762800.0
+      "volume": 32206900.0
+    },
+    {
+      "datetime": "2026-10-14",
+      "ticker": "BBD",
+      "close": 4.14,
+      "high": 4.19,
+      "low": 4.06,
+      "open": 4.1,
+      "source": "Twelve Data",
+      "volume": 42896300.0
+    },
+    {
+      "datetime": "2026-10-15",
+      "ticker": "NU",
+      "close": 14.73,
+      "high": 15.065,
+      "low": 14.4,
+      "open": 14.46,
+      "source": "Twelve Data",
+      "volume": 76170200.0
     },
     {
       "datetime": "2026-10-15",
@@ -29740,23 +29740,23 @@
     },
     {
       "datetime": "2026-10-15",
-      "ticker": "NU",
-      "close": 14.73,
-      "high": 15.065,
-      "low": 14.4,
-      "open": 14.46,
+      "ticker": "BBD",
+      "close": 4.03,
+      "high": 4.14,
+      "low": 3.98,
+      "open": 4.02,
       "source": "Twelve Data",
-      "volume": 76170200.0
+      "volume": 41762800.0
     },
     {
       "datetime": "2026-10-16",
-      "ticker": "BBD",
-      "close": 3.96,
-      "high": 4.07,
-      "low": 3.94,
-      "open": 4.06,
+      "ticker": "NU",
+      "close": 14.56,
+      "high": 14.945,
+      "low": 14.45,
+      "open": 14.71,
       "source": "Twelve Data",
-      "volume": 49281900.0
+      "volume": 45187000.0
     },
     {
       "ticker": "ITUB",
@@ -29770,13 +29770,13 @@
     },
     {
       "datetime": "2026-10-16",
-      "ticker": "NU",
-      "close": 14.56,
-      "high": 14.945,
-      "low": 14.45,
-      "open": 14.71,
+      "ticker": "BBD",
+      "close": 3.96,
+      "high": 4.07,
+      "low": 3.94,
+      "open": 4.06,
       "source": "Twelve Data",
-      "volume": 45187000.0
+      "volume": 49281900.0
     },
     {
       "datetime": "2026-10-19",
@@ -29809,16 +29809,6 @@
       "volume": 38289700.0
     },
     {
-      "datetime": "2026-10-20",
-      "ticker": "BBD",
-      "close": 4.08,
-      "high": 4.13,
-      "low": 4.0,
-      "open": 4.02,
-      "source": "Twelve Data",
-      "volume": 48325900.0
-    },
-    {
       "ticker": "NU",
       "datetime": "2026-10-20",
       "close": 15.09,
@@ -29839,14 +29829,24 @@
       "volume": 32754000.0
     },
     {
-      "datetime": "2026-10-21",
-      "ticker": "NU",
-      "close": 15.05,
-      "high": 15.37,
-      "low": 15.01,
-      "open": 15.21,
+      "datetime": "2026-10-20",
+      "ticker": "BBD",
+      "close": 4.08,
+      "high": 4.13,
+      "low": 4.0,
+      "open": 4.02,
       "source": "Twelve Data",
-      "volume": 66306900.0
+      "volume": 48325900.0
+    },
+    {
+      "datetime": "2026-10-21",
+      "ticker": "BBD",
+      "close": 4.05,
+      "high": 4.11,
+      "low": 4.04,
+      "open": 4.11,
+      "source": "Twelve Data",
+      "volume": 31361900.0
     },
     {
       "ticker": "ITUB",
@@ -29860,13 +29860,13 @@
     },
     {
       "datetime": "2026-10-21",
-      "ticker": "BBD",
-      "close": 4.05,
-      "high": 4.11,
-      "low": 4.04,
-      "open": 4.11,
+      "ticker": "NU",
+      "close": 15.05,
+      "high": 15.37,
+      "low": 15.01,
+      "open": 15.21,
       "source": "Twelve Data",
-      "volume": 31361900.0
+      "volume": 66306900.0
     },
     {
       "datetime": "2026-10-22",
@@ -29899,16 +29899,6 @@
       "volume": 58450500.0
     },
     {
-      "ticker": "BBD",
-      "datetime": "2026-10-23",
-      "close": 4.07,
-      "high": 4.09,
-      "low": 3.87,
-      "open": 3.9,
-      "source": "Twelve Data",
-      "volume": 62321300.0
-    },
-    {
       "datetime": "2026-10-23",
       "ticker": "NU",
       "close": 15.16,
@@ -29927,6 +29917,16 @@
       "open": 9.48,
       "source": "Twelve Data",
       "volume": 31574000.0
+    },
+    {
+      "ticker": "BBD",
+      "datetime": "2026-10-23",
+      "close": 4.07,
+      "high": 4.09,
+      "low": 3.87,
+      "open": 3.9,
+      "source": "Twelve Data",
+      "volume": 62321300.0
     },
     {
       "ticker": "NU",
@@ -29969,16 +29969,6 @@
       "volume": 99667300.0
     },
     {
-      "ticker": "BBD",
-      "datetime": "2026-10-27",
-      "close": 2.91,
-      "high": 3.06,
-      "low": 2.9,
-      "open": 3.0,
-      "source": "Twelve Data",
-      "volume": 82407100.0
-    },
-    {
       "datetime": "2026-10-27",
       "ticker": "ITUB",
       "close": 7.67,
@@ -29990,13 +29980,13 @@
     },
     {
       "ticker": "BBD",
-      "datetime": "2026-10-28",
-      "close": 2.73,
-      "high": 2.89,
-      "low": 2.73,
-      "open": 2.85,
+      "datetime": "2026-10-27",
+      "close": 2.91,
+      "high": 3.06,
+      "low": 2.9,
+      "open": 3.0,
       "source": "Twelve Data",
-      "volume": 101026200.0
+      "volume": 82407100.0
     },
     {
       "ticker": "ITUB",
@@ -30007,6 +29997,16 @@
       "open": 7.58,
       "source": "Twelve Data",
       "volume": 35419600.0
+    },
+    {
+      "ticker": "BBD",
+      "datetime": "2026-10-28",
+      "close": 2.73,
+      "high": 2.89,
+      "low": 2.73,
+      "open": 2.85,
+      "source": "Twelve Data",
+      "volume": 101026200.0
     },
     {
       "ticker": "NU",
@@ -30079,14 +30079,14 @@
       "volume": 66517900.0
     },
     {
-      "ticker": "NU",
       "datetime": "2026-11-02",
-      "close": 11.62,
-      "high": 12.03,
-      "low": 11.59,
-      "open": 11.79,
+      "ticker": "BBD",
+      "close": 2.56,
+      "high": 2.65,
+      "low": 2.55,
+      "open": 2.6,
       "source": "Twelve Data",
-      "volume": 68994700.0
+      "volume": 40503000.0
     },
     {
       "ticker": "ITUB",
@@ -30099,14 +30099,14 @@
       "volume": 22020300.0
     },
     {
+      "ticker": "NU",
       "datetime": "2026-11-02",
-      "ticker": "BBD",
-      "close": 2.56,
-      "high": 2.65,
-      "low": 2.55,
-      "open": 2.6,
+      "close": 11.62,
+      "high": 12.03,
+      "low": 11.59,
+      "open": 11.79,
       "source": "Twelve Data",
-      "volume": 40503000.0
+      "volume": 68994700.0
     },
     {
       "ticker": "NU",
@@ -30139,6 +30139,16 @@
       "volume": 73195300.0
     },
     {
+      "datetime": "2026-11-04",
+      "ticker": "NU",
+      "close": 11.99,
+      "high": 12.16,
+      "low": 11.84,
+      "open": 11.95,
+      "source": "Twelve Data",
+      "volume": 87546000.0
+    },
+    {
       "ticker": "ITUB",
       "datetime": "2026-11-04",
       "close": 7.28,
@@ -30159,16 +30169,6 @@
       "volume": 79277100.0
     },
     {
-      "datetime": "2026-11-04",
-      "ticker": "NU",
-      "close": 11.99,
-      "high": 12.16,
-      "low": 11.84,
-      "open": 11.95,
-      "source": "Twelve Data",
-      "volume": 87546000.0
-    },
-    {
       "ticker": "NU",
       "datetime": "2026-11-05",
       "close": 11.74,
@@ -30180,16 +30180,6 @@
     },
     {
       "datetime": "2026-11-05",
-      "ticker": "ITUB",
-      "close": 7.29,
-      "high": 7.36,
-      "low": 7.14,
-      "open": 7.3,
-      "source": "Twelve Data",
-      "volume": 35427200.0
-    },
-    {
-      "datetime": "2026-11-05",
       "ticker": "BBD",
       "close": 2.51,
       "high": 2.6,
@@ -30197,6 +30187,16 @@
       "open": 2.59,
       "source": "Twelve Data",
       "volume": 52929100.0
+    },
+    {
+      "datetime": "2026-11-05",
+      "ticker": "ITUB",
+      "close": 7.29,
+      "high": 7.36,
+      "low": 7.14,
+      "open": 7.3,
+      "source": "Twelve Data",
+      "volume": 35427200.0
     },
     {
       "ticker": "NU",
@@ -30289,16 +30289,6 @@
       "volume": 39615900.0
     },
     {
-      "ticker": "BBD",
-      "datetime": "2026-11-11",
-      "close": 2.57,
-      "high": 2.62,
-      "low": 2.57,
-      "open": 2.61,
-      "source": "Twelve Data",
-      "volume": 48210700.0
-    },
-    {
       "ticker": "NU",
       "datetime": "2026-11-11",
       "close": 12.32,
@@ -30319,6 +30309,16 @@
       "volume": 22843900.0
     },
     {
+      "ticker": "BBD",
+      "datetime": "2026-11-11",
+      "close": 2.57,
+      "high": 2.62,
+      "low": 2.57,
+      "open": 2.61,
+      "source": "Twelve Data",
+      "volume": 48210700.0
+    },
+    {
       "datetime": "2026-11-12",
       "ticker": "NU",
       "close": 11.83,
@@ -30329,16 +30329,6 @@
       "volume": 60179800.0
     },
     {
-      "datetime": "2026-11-12",
-      "ticker": "ITUB",
-      "close": 7.37,
-      "high": 7.5,
-      "low": 7.31,
-      "open": 7.42,
-      "source": "Twelve Data",
-      "volume": 23127700.0
-    },
-    {
       "ticker": "BBD",
       "datetime": "2026-11-12",
       "close": 2.51,
@@ -30347,6 +30337,16 @@
       "open": 2.52,
       "source": "Twelve Data",
       "volume": 31134600.0
+    },
+    {
+      "datetime": "2026-11-12",
+      "ticker": "ITUB",
+      "close": 7.37,
+      "high": 7.5,
+      "low": 7.31,
+      "open": 7.42,
+      "source": "Twelve Data",
+      "volume": 23127700.0
     },
     {
       "ticker": "NU",
@@ -30360,16 +30360,6 @@
     },
     {
       "datetime": "2026-11-13",
-      "ticker": "ITUB",
-      "close": 7.53,
-      "high": 7.58,
-      "low": 7.39,
-      "open": 7.39,
-      "source": "Twelve Data",
-      "volume": 18901700.0
-    },
-    {
-      "datetime": "2026-11-13",
       "ticker": "BBD",
       "close": 2.57,
       "high": 2.58,
@@ -30377,6 +30367,16 @@
       "open": 2.51,
       "source": "Twelve Data",
       "volume": 28116600.0
+    },
+    {
+      "datetime": "2026-11-13",
+      "ticker": "ITUB",
+      "close": 7.53,
+      "high": 7.58,
+      "low": 7.39,
+      "open": 7.39,
+      "source": "Twelve Data",
+      "volume": 18901700.0
     },
     {
       "datetime": "2026-11-16",
@@ -30389,6 +30389,16 @@
       "volume": 89794500.0
     },
     {
+      "datetime": "2026-11-16",
+      "ticker": "BBD",
+      "close": 2.44,
+      "high": 2.51,
+      "low": 2.42,
+      "open": 2.5,
+      "source": "Twelve Data",
+      "volume": 40946500.0
+    },
+    {
       "ticker": "ITUB",
       "datetime": "2026-11-16",
       "close": 7.13,
@@ -30399,14 +30409,14 @@
       "volume": 16366400.0
     },
     {
-      "datetime": "2026-11-16",
-      "ticker": "BBD",
-      "close": 2.44,
-      "high": 2.51,
-      "low": 2.42,
-      "open": 2.5,
+      "ticker": "NU",
+      "datetime": "2026-11-17",
+      "close": 12.33,
+      "high": 12.83,
+      "low": 12.243,
+      "open": 12.73,
       "source": "Twelve Data",
-      "volume": 40946500.0
+      "volume": 52098600.0
     },
     {
       "ticker": "ITUB",
@@ -30427,16 +30437,6 @@
       "open": 2.48,
       "source": "Twelve Data",
       "volume": 33091100.0
-    },
-    {
-      "ticker": "NU",
-      "datetime": "2026-11-17",
-      "close": 12.33,
-      "high": 12.83,
-      "low": 12.243,
-      "open": 12.73,
-      "source": "Twelve Data",
-      "volume": 52098600.0
     },
     {
       "datetime": "2026-11-18",
@@ -30469,16 +30469,6 @@
       "volume": 49874900.0
     },
     {
-      "datetime": "2026-11-19",
-      "ticker": "NU",
-      "close": 11.82,
-      "high": 12.4,
-      "low": 11.8,
-      "open": 12.2,
-      "source": "Twelve Data",
-      "volume": 55616600.0
-    },
-    {
       "ticker": "ITUB",
       "datetime": "2026-11-19",
       "close": 6.69,
@@ -30497,6 +30487,16 @@
       "open": 2.38,
       "source": "Twelve Data",
       "volume": 61525500.0
+    },
+    {
+      "datetime": "2026-11-19",
+      "ticker": "NU",
+      "close": 11.82,
+      "high": 12.4,
+      "low": 11.8,
+      "open": 12.2,
+      "source": "Twelve Data",
+      "volume": 55616600.0
     },
     {
       "ticker": "NU",
@@ -30539,6 +30539,16 @@
       "volume": 55167200.0
     },
     {
+      "ticker": "ITUB",
+      "datetime": "2026-11-23",
+      "close": 6.69,
+      "high": 6.75,
+      "low": 6.6,
+      "open": 6.71,
+      "source": "Twelve Data",
+      "volume": 22379400.0
+    },
+    {
       "ticker": "BBD",
       "datetime": "2026-11-23",
       "close": 2.29,
@@ -30549,14 +30559,14 @@
       "volume": 44878500.0
     },
     {
-      "ticker": "ITUB",
-      "datetime": "2026-11-23",
-      "close": 6.69,
-      "high": 6.75,
-      "low": 6.6,
-      "open": 6.71,
+      "datetime": "2026-11-24",
+      "ticker": "BBD",
+      "close": 2.29,
+      "high": 2.41,
+      "low": 2.27,
+      "open": 2.4,
       "source": "Twelve Data",
-      "volume": 22379400.0
+      "volume": 48226300.0
     },
     {
       "datetime": "2026-11-24",
@@ -30577,16 +30587,6 @@
       "open": 6.92,
       "source": "Twelve Data",
       "volume": 27306400.0
-    },
-    {
-      "datetime": "2026-11-24",
-      "ticker": "BBD",
-      "close": 2.29,
-      "high": 2.41,
-      "low": 2.27,
-      "open": 2.4,
-      "source": "Twelve Data",
-      "volume": 48226300.0
     },
     {
       "datetime": "2026-11-25",
@@ -30659,16 +30659,6 @@
       "volume": 61567200.0
     },
     {
-      "ticker": "BBD",
-      "datetime": "2026-11-30",
-      "close": 2.87,
-      "high": 2.89,
-      "low": 2.79,
-      "open": 2.87,
-      "source": "Twelve Data",
-      "volume": 64255400.0
-    },
-    {
       "ticker": "ITUB",
       "datetime": "2026-11-30",
       "close": 7.81,
@@ -30677,6 +30667,16 @@
       "open": 7.74,
       "source": "Twelve Data",
       "volume": 30059100.0
+    },
+    {
+      "ticker": "BBD",
+      "datetime": "2026-11-30",
+      "close": 2.87,
+      "high": 2.89,
+      "low": 2.79,
+      "open": 2.87,
+      "source": "Twelve Data",
+      "volume": 64255400.0
     },
     {
       "ticker": "NU",
@@ -30689,16 +30689,6 @@
       "volume": 53206700.0
     },
     {
-      "ticker": "ITUB",
-      "datetime": "2026-12-01",
-      "close": 7.54,
-      "high": 7.76,
-      "low": 7.52,
-      "open": 7.68,
-      "source": "Twelve Data",
-      "volume": 25408600.0
-    },
-    {
       "ticker": "BBD",
       "datetime": "2026-12-01",
       "close": 2.74,
@@ -30707,6 +30697,16 @@
       "open": 2.81,
       "source": "Twelve Data",
       "volume": 68066400.0
+    },
+    {
+      "ticker": "ITUB",
+      "datetime": "2026-12-01",
+      "close": 7.54,
+      "high": 7.76,
+      "low": 7.52,
+      "open": 7.68,
+      "source": "Twelve Data",
+      "volume": 25408600.0
     },
     {
       "datetime": "2026-12-02",
@@ -30719,16 +30719,6 @@
       "volume": 58008100.0
     },
     {
-      "datetime": "2026-12-02",
-      "ticker": "ITUB",
-      "close": 7.35,
-      "high": 7.48,
-      "low": 7.34,
-      "open": 7.45,
-      "source": "Twelve Data",
-      "volume": 24165100.0
-    },
-    {
       "ticker": "BBD",
       "datetime": "2026-12-02",
       "close": 2.64,
@@ -30737,6 +30727,16 @@
       "open": 2.67,
       "source": "Twelve Data",
       "volume": 46460400.0
+    },
+    {
+      "datetime": "2026-12-02",
+      "ticker": "ITUB",
+      "close": 7.35,
+      "high": 7.48,
+      "low": 7.34,
+      "open": 7.45,
+      "source": "Twelve Data",
+      "volume": 24165100.0
     },
     {
       "datetime": "2026-12-03",
@@ -30749,16 +30749,6 @@
       "volume": 73258700.0
     },
     {
-      "datetime": "2026-12-03",
-      "ticker": "BBD",
-      "close": 2.55,
-      "high": 2.63,
-      "low": 2.52,
-      "open": 2.62,
-      "source": "Twelve Data",
-      "volume": 39757200.0
-    },
-    {
       "ticker": "ITUB",
       "datetime": "2026-12-03",
       "close": 7.13,
@@ -30769,14 +30759,14 @@
       "volume": 33017100.0
     },
     {
-      "datetime": "2026-12-04",
-      "ticker": "NU",
-      "close": 11.99,
-      "high": 12.175,
-      "low": 11.88,
-      "open": 12.08,
+      "datetime": "2026-12-03",
+      "ticker": "BBD",
+      "close": 2.55,
+      "high": 2.63,
+      "low": 2.52,
+      "open": 2.62,
       "source": "Twelve Data",
-      "volume": 50028600.0
+      "volume": 39757200.0
     },
     {
       "datetime": "2026-12-04",
@@ -30797,6 +30787,16 @@
       "open": 7.14,
       "source": "Twelve Data",
       "volume": 16138900.0
+    },
+    {
+      "datetime": "2026-12-04",
+      "ticker": "NU",
+      "close": 11.99,
+      "high": 12.175,
+      "low": 11.88,
+      "open": 12.08,
+      "source": "Twelve Data",
+      "volume": 50028600.0
     },
     {
       "ticker": "NU",
@@ -30860,13 +30860,13 @@
     },
     {
       "datetime": "2026-12-09",
-      "ticker": "BBD",
-      "close": 2.47,
-      "high": 2.48,
-      "low": 2.41,
-      "open": 2.44,
+      "ticker": "NU",
+      "close": 13.03,
+      "high": 13.06,
+      "low": 12.52,
+      "open": 12.6,
       "source": "Twelve Data",
-      "volume": 36603500.0
+      "volume": 118371300.0
     },
     {
       "datetime": "2026-12-09",
@@ -30880,13 +30880,13 @@
     },
     {
       "datetime": "2026-12-09",
-      "ticker": "NU",
-      "close": 13.03,
-      "high": 13.06,
-      "low": 12.52,
-      "open": 12.6,
+      "ticker": "BBD",
+      "close": 2.47,
+      "high": 2.48,
+      "low": 2.41,
+      "open": 2.44,
       "source": "Twelve Data",
-      "volume": 118371300.0
+      "volume": 36603500.0
     },
     {
       "datetime": "2026-12-10",
@@ -30900,16 +30900,6 @@
     },
     {
       "datetime": "2026-12-10",
-      "ticker": "ITUB",
-      "close": 6.66,
-      "high": 6.72,
-      "low": 6.62,
-      "open": 6.68,
-      "source": "Twelve Data",
-      "volume": 32115200.0
-    },
-    {
-      "datetime": "2026-12-10",
       "ticker": "BBD",
       "close": 2.36,
       "high": 2.4,
@@ -30917,6 +30907,16 @@
       "open": 2.39,
       "source": "Twelve Data",
       "volume": 49417200.0
+    },
+    {
+      "datetime": "2026-12-10",
+      "ticker": "ITUB",
+      "close": 6.66,
+      "high": 6.72,
+      "low": 6.62,
+      "open": 6.68,
+      "source": "Twelve Data",
+      "volume": 32115200.0
     },
     {
       "datetime": "2026-12-11",
@@ -30950,13 +30950,13 @@
     },
     {
       "datetime": "2026-12-14",
-      "ticker": "BBD",
-      "close": 2.33,
-      "high": 2.38,
-      "low": 2.33,
-      "open": 2.36,
+      "ticker": "NU",
+      "close": 12.54,
+      "high": 12.677,
+      "low": 12.46,
+      "open": 12.575,
       "source": "Twelve Data",
-      "volume": 23845100.0
+      "volume": 45933500.0
     },
     {
       "ticker": "ITUB",
@@ -30970,23 +30970,23 @@
     },
     {
       "datetime": "2026-12-14",
-      "ticker": "NU",
-      "close": 12.54,
-      "high": 12.677,
-      "low": 12.46,
-      "open": 12.575,
+      "ticker": "BBD",
+      "close": 2.33,
+      "high": 2.38,
+      "low": 2.33,
+      "open": 2.36,
       "source": "Twelve Data",
-      "volume": 45933500.0
+      "volume": 23845100.0
     },
     {
+      "ticker": "BBD",
       "datetime": "2026-12-15",
-      "ticker": "ITUB",
-      "close": 6.47,
-      "high": 6.65,
-      "low": 6.47,
-      "open": 6.55,
+      "close": 2.31,
+      "high": 2.37,
+      "low": 2.3,
+      "open": 2.32,
       "source": "Twelve Data",
-      "volume": 21816100.0
+      "volume": 30378300.0
     },
     {
       "ticker": "NU",
@@ -30999,14 +30999,14 @@
       "volume": 57187800.0
     },
     {
-      "ticker": "BBD",
       "datetime": "2026-12-15",
-      "close": 2.31,
-      "high": 2.37,
-      "low": 2.3,
-      "open": 2.32,
+      "ticker": "ITUB",
+      "close": 6.47,
+      "high": 6.65,
+      "low": 6.47,
+      "open": 6.55,
       "source": "Twelve Data",
-      "volume": 30378300.0
+      "volume": 21816100.0
     },
     {
       "datetime": "2026-12-16",
@@ -31070,6 +31070,16 @@
     },
     {
       "datetime": "2026-12-18",
+      "ticker": "NU",
+      "close": 12.76,
+      "high": 12.82,
+      "low": 12.515,
+      "open": 12.58,
+      "source": "Twelve Data",
+      "volume": 41075100.0
+    },
+    {
+      "datetime": "2026-12-18",
       "ticker": "ITUB",
       "close": 6.73,
       "high": 6.8,
@@ -31089,16 +31099,6 @@
       "volume": 53165200.0
     },
     {
-      "datetime": "2026-12-18",
-      "ticker": "NU",
-      "close": 12.76,
-      "high": 12.82,
-      "low": 12.515,
-      "open": 12.58,
-      "source": "Twelve Data",
-      "volume": 41075100.0
-    },
-    {
       "datetime": "2026-12-21",
       "ticker": "NU",
       "close": 12.87,
@@ -31107,16 +31107,6 @@
       "open": 12.87,
       "source": "Twelve Data",
       "volume": 39943800.0
-    },
-    {
-      "datetime": "2026-12-21",
-      "ticker": "ITUB",
-      "close": 6.89,
-      "high": 6.92,
-      "low": 6.77,
-      "open": 6.78,
-      "source": "Twelve Data",
-      "volume": 14870400.0
     },
     {
       "datetime": "2026-12-21",
@@ -31129,6 +31119,16 @@
       "volume": 29512100.0
     },
     {
+      "datetime": "2026-12-21",
+      "ticker": "ITUB",
+      "close": 6.89,
+      "high": 6.92,
+      "low": 6.77,
+      "open": 6.78,
+      "source": "Twelve Data",
+      "volume": 14870400.0
+    },
+    {
       "datetime": "2026-12-22",
       "ticker": "NU",
       "close": 13.12,
@@ -31136,17 +31136,17 @@
       "low": 12.7,
       "open": 12.73,
       "source": "Twelve Data",
-      "volume": 52873618.0
+      "volume": 52875800.0
     },
     {
       "ticker": "ITUB",
       "datetime": "2026-12-22",
       "close": 6.85,
-      "high": 6.865,
+      "high": 6.87,
       "low": 6.76,
       "open": 6.78,
       "source": "Twelve Data",
-      "volume": 17226959.0
+      "volume": 17227000.0
     },
     {
       "datetime": "2026-12-22",
@@ -31156,7 +31156,7 @@
       "low": 2.44,
       "open": 2.46,
       "source": "Twelve Data",
-      "volume": 44813560.0
+      "volume": 44814200.0
     },
     {
       "datetime": "2026-12-23",
@@ -31166,7 +31166,7 @@
       "low": 13.05,
       "open": 13.1,
       "source": "Twelve Data",
-      "volume": 43257854.0
+      "volume": 43263200.0
     },
     {
       "datetime": "2026-12-23",
@@ -31176,7 +31176,7 @@
       "low": 6.83,
       "open": 6.83,
       "source": "Twelve Data",
-      "volume": 18876570.0
+      "volume": 18876600.0
     },
     {
       "datetime": "2026-12-23",
@@ -31186,7 +31186,37 @@
       "low": 2.45,
       "open": 2.47,
       "source": "Twelve Data",
-      "volume": 24244261.0
+      "volume": 24248900.0
+    },
+    {
+      "ticker": "NU",
+      "datetime": "2026-12-24",
+      "close": 13.41,
+      "high": 13.54,
+      "low": 13.29,
+      "open": 13.31,
+      "source": "Twelve Data",
+      "volume": 19719342.0
+    },
+    {
+      "datetime": "2026-12-24",
+      "ticker": "ITUB",
+      "close": 6.97,
+      "high": 6.99,
+      "low": 6.94,
+      "open": 6.96,
+      "source": "Twelve Data",
+      "volume": 5587273.0
+    },
+    {
+      "datetime": "2026-12-24",
+      "ticker": "BBD",
+      "close": 2.52,
+      "high": 2.53,
+      "low": 2.5,
+      "open": 2.51,
+      "source": "Twelve Data",
+      "volume": 9169451.0
     }
   ],
   "financial": [
@@ -70008,41 +70038,41 @@
         "selic_meta_pct": 13.75
       },
       {
-        "data": "2026-12-24",
+        "data": "2026-12-25",
         "selic_meta_pct": 13.75
       }
     ],
     "source": "Banco Central do Brasil · SGS 432 (meta Selic definida pelo Copom) · via MongoDB Atlas"
   },
   "parecer_ia": {
-    "resumo": "O Nubank está bem no lucro e na rentabilidade: o lucro líquido subiu de US$ 1,97 bi para US$ 2,87 bi em 2025, com margem de 18,2%. O crescimento de clientes desacelerou (14,7% contra 21,6%) e a ação caiu 21% no último ano, embora tenha subido 176,4% desde 2022. A folga de capital segue confortável, com Basileia de 16,57% contra mínimo de 10,5%.",
+    "resumo": "O Nubank segue forte: lucro subiu de US$ 1,97 bi para US$ 2,87 bi em 2025 e a margem líquida chegou a 18,2%. Ainda assim, o crescimento de clientes desacelerou (14,7% contra 21,6% no ano anterior) e a folga de capital caiu. Por isso, a empresa está bem, mas com pontos de atenção.",
     "areas": {
       "crescimento": {
         "status": "atencao",
-        "motivo": "Já são 131 milhões de clientes, mas o crescimento caiu de 21,6% para 14,7% no ano."
+        "motivo": "Chegou a 131 milhões de clientes, mas o ritmo caiu de 21,6% para 14,7% em um ano."
       },
       "rentabilidade": {
         "status": "bom",
-        "motivo": "Lucro de US$ 2,87 bi, alta de 46% sobre 2024, e margem líquida subindo de 17,1% para 18,2%."
+        "motivo": "Receita cresceu 37% e o lucro líquido subiu para US$ 2,87 bi, com margem de 18,2%."
       },
       "capital": {
-        "status": "bom",
-        "motivo": "Basileia de 16,57%, com folga de 6,07 pontos acima do mínimo de 10,5%, embora tenha caído de 18,08%."
+        "status": "atencao",
+        "motivo": "Basileia de 16,57% está acima do mínimo de 10,5%, mas caiu de 18,08% em um ano."
       },
       "mercado": {
         "status": "atencao",
-        "motivo": "Ação caiu 21% em 1 ano, pior que Itaú (-1,7%), mas subiu 176,4% desde 2022, bem acima de Itaú (37,5%) e Bradesco (-32,6%)."
+        "motivo": "Em 1 ano a ação caiu 19,9%, pior que Itaú (-1,4%); em todo o período subiu 180%, contra 38,1% do Itaú."
       },
       "clientes": {
-        "status": "bom",
-        "motivo": "10,68 reclamações procedentes por milhão de clientes, bem abaixo de Itaú (43,2) e Bradesco (57,23); segurança e fraude lideram os temas."
+        "status": "atencao",
+        "motivo": "Reclamações procedentes são as menores entre os três, mas segurança e fraude somam 40,9% dos temas."
       }
     },
-    "conselho": "Priorizar segurança e prevenção de fraudes, tema de 40,9% das queixas, para manter a confiança dos clientes enquanto o crescimento de novos clientes desacelera.",
-    "gerado_em": "2026-12-24T01:51:45Z",
+    "conselho": "Priorizar a segurança contra fraudes, tema de maior peso nas queixas, e manter o capital com folga conforme os ativos de risco crescem, sem perder a qualidade do atendimento.",
+    "gerado_em": "2026-12-25T01:45:35Z",
     "modelo": "claude-haiku-5-5",
-    "dados_ate": "2026-12-24 01:51:37 UTC",
-    "indicadores_hash": "b41621127bd4aa50",
+    "dados_ate": "2026-12-25 01:45:27 UTC",
+    "indicadores_hash": "0c813bd1cb46649c",
     "aviso": "Análise automática gerada por IA a partir dos dados do dashboard, para fins educacionais. Não é recomendação de investimento."
   },
   "chat_faq": {
@@ -70050,62 +70080,62 @@
       {
         "id": "esta_bem",
         "pergunta": "O Nubank está bem?",
-        "resposta": "Sim, em 2025 o Nubank teve lucro líquido de US$ 2,87 bi (vs. US$ 1,97 bi em 2024), margem de 18,2% e 131 milhões de clientes. Ao mesmo tempo, o crescimento de clientes desacelerou para 14,7% (contra 21,6% no ano anterior) e a ação caiu 21% no último ano."
+        "resposta": "Sim, em 2025 o Nubank teve lucro de US$ 2,87 bi, alta ante US$ 1,97 bi em 2024, e margem líquida de 18,2% (17,1% antes). Clientes somaram 131 milhões. Há pontos de atenção: crescimento de clientes desacelerou para 14,7% (21,6% antes) e a folga de capital caiu."
       },
       {
         "id": "lucro_prejuizo",
         "pergunta": "O Nubank dá lucro ou prejuízo? Quanto?",
-        "resposta": "Lucro. Em 2025 o lucro líquido foi de US$ 2,87 bi, com receita de US$ 15,77 bi. Em 2021 e 2022 houve prejuízo (US$ -0,17 bi e US$ -0,36 bi)."
+        "resposta": "Lucro. Em 2025 o lucro líquido foi de US$ 2,87 bi, com receita de US$ 15,77 bi. O dashboard mostra lucro em 2023, 2024 e 2025, e prejuízo apenas em 2021 (US$ -0,17 bi) e 2022 (US$ -0,36 bi)."
       },
       {
         "id": "quando_lucro",
         "pergunta": "Quando o Nubank começou a dar lucro?",
-        "resposta": "O primeiro ano com lucro foi 2023, com lucro líquido de US$ 1,03 bi. Após prejuízos em 2021 e 2022, o lucro se manteve em 2024 (US$ 1,97 bi) e 2025 (US$ 2,87 bi)."
+        "resposta": "O primeiro ano com lucro foi 2023, com lucro líquido de US$ 1,03 bi. Antes disso, o Nubank teve prejuízo em 2021 e em 2022."
       },
       {
         "id": "por_que_lucro",
         "pergunta": "Por que o lucro cresceu?",
-        "resposta": "A receita cresceu 37% em 2025, chegando a US$ 15,77 bi, e a base de clientes subiu para 131 milhões. A receita mensal por cliente ativo foi de US$ 13,30 contra custo de US$ 0,80, o que elevou a margem líquida de 17,1% para 18,2%. Também contribuiu a carteira de crédito, que cresceu 58% no ano e chegou a US$ 32,7 bi."
+        "resposta": "A receita cresceu 37% em 2025, para US$ 15,77 bi, e a receita mensal por cliente ativo foi de US$ 13,30 contra custo de US$ 0,80. A carteira de crédito subiu 58%, para US$ 32,7 bi, e a clientela chegou a 131 milhões. Juntos, esses fatores elevaram o lucro para US$ 2,87 bi."
       },
       {
         "id": "crescimento",
         "pergunta": "O Nubank ainda está crescendo?",
-        "resposta": "Sim, mas em ritmo menor. Os clientes passaram de 114,2 milhões para 131,0 milhões em 2025, alta de 14,7%, abaixo dos 21,6% do ano anterior. A receita, porém, segue crescendo forte, 37% no ano."
+        "resposta": "Sim, mas em ritmo menor. Os clientes chegaram a 131 milhões em 2025, alta de 14,7%, abaixo dos 21,6% do ano anterior. A taxa de atividade é de 83,4%."
       },
       {
         "id": "capital",
         "pergunta": "O capital do Nubank é suficiente?",
-        "resposta": "Sim. Em 31/12/2025 o Índice de Basileia era de 16,57%, acima do mínimo exigido de 10,5% (com colchão), com folga de 6,07 pontos percentuais. O índice caiu em relação a 18,08% de um ano antes, pois os ativos ponderados por risco cresceram 38,1%."
+        "resposta": "Sim, hoje está acima do mínimo. O Índice de Basileia em 31/12/2025 foi de 16,57%, contra o mínimo exigido de 10,5%, com folga de 6,07 pontos percentuais. Porém, esse índice era 18,08% um ano antes, e os ativos ponderados por risco cresceram 38,1%."
       },
       {
         "id": "acao",
         "pergunta": "Como está a ação do Nubank na bolsa?",
-        "resposta": "Na última data do dashboard (23/12/2026), a NU fechou a US$ 13,24, com alta de 11,6% no mês, queda de 21% em 1 ano e alta de 176,4% desde 02/11/2022. Não é possível dar recomendação de compra ou venda."
+        "resposta": "Pelo dashboard, em 24/12/2026 a NU fechou a US$ 13,41, com alta de 8,5% no mês, 2,1% em seis meses e queda de 19,9% em um ano. No período total desde 02/11/2022 a variação foi de 180%. O dashboard não traz recomendação de compra ou venda."
       },
       {
         "id": "reclamacoes",
         "pergunta": "Os clientes reclamam muito do Nubank?",
-        "resposta": "Os dados não indicam volume excessivo. No 3º trimestre de 2026 o Nubank teve 10,68 reclamações procedentes por milhão de clientes no BCB, bem abaixo de Itaú (43,2) e Bradesco (57,23), e menos que os 12,67 de um ano antes. Segurança e fraude são 40,9% dos principais temas."
+        "resposta": "Os dados indicam menos reclamações que os concorrentes. No 3º trimestre de 2026, o Nubank teve 10,68 reclamações procedentes por milhão de clientes, contra 43,2 do Itaú e 57,23 do Bradesco, e 12,67 um ano antes. Os temas mais citados são segurança e fraude (40,9%)."
       },
       {
         "id": "selic",
         "pergunta": "Como os juros (Selic) afetam o Nubank?",
-        "resposta": "O dashboard mostra a Selic em 13,75% ao ano desde 17/09/2026, abaixo dos 14,00% anteriores e do pico de 15,00%. O dashboard não traz análise detalhada do efeito da taxa sobre o resultado do Nubank."
+        "resposta": "O dashboard mostra a Selic meta em 13,75% ao ano desde 17/09/2026, abaixo dos 14,0% anteriores e do pico de 15,0%. O dashboard não traz um dado que quantifique o efeito direto da Selic sobre o resultado do Nubank."
       },
       {
         "id": "riscos",
         "pergunta": "Quais são os principais riscos do Nubank?",
-        "resposta": "Pelos dados, os principais riscos são: segurança e fraudes (40,9% dos temas de reclamação), cadastros (21,9%) e problemas com conta (12,0%). Também há a desaceleração de novos clientes (14,7% em 2025) e a queda da ação de 21% no último ano."
+        "resposta": "Os principais riscos que aparecem nos dados são segurança e fraude, tema de 40,9% das queixas, e o consumo de capital, já que os ativos de risco cresceram 38,1% e a folga de Basileia caiu de 18,08% para 16,57%. Também há desaceleração de clientes, de 21,6% para 14,7%. O dashboard não detalha outros riscos."
       },
       {
         "id": "melhorar",
         "pergunta": "O que o Nubank deveria fazer para melhorar?",
-        "resposta": "A empresa deveria priorizar segurança e prevenção de fraudes, que concentram 40,9% das queixas, para manter a confiança dos clientes. Também vale atacar cadastros (21,9%) e a retomada do crescimento de clientes, que desacelerou para 14,7%."
+        "resposta": "A empresa deveria priorizar a segurança contra fraudes, que concentra 40,9% dos temas de reclamação. Também deve manter o capital com folga acima dos 10,5% exigidos, conforme os ativos de risco crescem. Vale cuidar da qualidade do atendimento para retomar o crescimento de clientes."
       }
     ],
-    "gerado_em": "2026-12-24T01:51:55Z",
+    "gerado_em": "2026-12-25T01:45:44Z",
     "modelo": "claude-haiku-5-5",
-    "contexto_hash": "8bdce087343a8a14",
+    "contexto_hash": "e3c16a5bcba88b4f",
     "aviso": "Análise automática gerada por IA a partir dos dados do dashboard, para fins educacionais. Não é recomendação de investimento."
   },
   "sources": [
