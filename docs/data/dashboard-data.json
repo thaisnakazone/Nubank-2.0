@@ -5,7 +5,7 @@
     "generated_from": "Twelve Data API & MongoDB Atlas + Relatórios Oficiais",
     "risk_source": "Pilar 3 · dados regulatórios locais 2021–2025",
     "market_source": "Twelve Data API via MongoDB Atlas (atualização automatizada)",
-    "updated_at": "2026-12-25 01:45:27 UTC"
+    "updated_at": "2026-12-26 01:43:36 UTC"
   },
   "headline": {
     "latest_year": 2025,
@@ -31196,7 +31196,7 @@
       "low": 13.29,
       "open": 13.31,
       "source": "Twelve Data",
-      "volume": 19719342.0
+      "volume": 19719300.0
     },
     {
       "datetime": "2026-12-24",
@@ -31206,7 +31206,7 @@
       "low": 6.94,
       "open": 6.96,
       "source": "Twelve Data",
-      "volume": 5587273.0
+      "volume": 5587300.0
     },
     {
       "datetime": "2026-12-24",
@@ -31216,7 +31216,7 @@
       "low": 2.5,
       "open": 2.51,
       "source": "Twelve Data",
-      "volume": 9169451.0
+      "volume": 9169500.0
     }
   ],
   "financial": [
@@ -70038,40 +70038,40 @@
         "selic_meta_pct": 13.75
       },
       {
-        "data": "2026-12-25",
+        "data": "2026-12-26",
         "selic_meta_pct": 13.75
       }
     ],
     "source": "Banco Central do Brasil · SGS 432 (meta Selic definida pelo Copom) · via MongoDB Atlas"
   },
   "parecer_ia": {
-    "resumo": "O Nubank segue forte: lucro subiu de US$ 1,97 bi para US$ 2,87 bi em 2025 e a margem líquida chegou a 18,2%. Ainda assim, o crescimento de clientes desacelerou (14,7% contra 21,6% no ano anterior) e a folga de capital caiu. Por isso, a empresa está bem, mas com pontos de atenção.",
+    "resumo": "O Nubank segue forte em 2025: a receita cresceu 37% para US$ 15,77 bi e o lucro subiu para US$ 2,87 bi, com margem de 18,2%. Os clientes chegaram a 131 milhões, e a folga de capital (Basileia de 16,57%, contra mínimo de 10,5%) é confortável. O ponto de atenção é que a ação caiu 19,9% no último ano, embora tenha subido 180% desde nov/2022.",
     "areas": {
       "crescimento": {
-        "status": "atencao",
-        "motivo": "Chegou a 131 milhões de clientes, mas o ritmo caiu de 21,6% para 14,7% em um ano."
+        "status": "bom",
+        "motivo": "Clientes subiram 14,7% em 2025, chegando a 131 milhões, mas o ritmo caiu em relação aos 21,6% do ano anterior."
       },
       "rentabilidade": {
         "status": "bom",
-        "motivo": "Receita cresceu 37% e o lucro líquido subiu para US$ 2,87 bi, com margem de 18,2%."
+        "motivo": "Lucro líquido subiu de US$ 1,97 bi para US$ 2,87 bi e a margem líquida foi de 18,2%, acima dos 17,1% anteriores."
       },
       "capital": {
-        "status": "atencao",
-        "motivo": "Basileia de 16,57% está acima do mínimo de 10,5%, mas caiu de 18,08% em um ano."
+        "status": "bom",
+        "motivo": "Basileia de 16,57% está 6,07 pontos acima do mínimo exigido de 10,5%, mas caiu ante 18,08% de um ano atrás."
       },
       "mercado": {
         "status": "atencao",
-        "motivo": "Em 1 ano a ação caiu 19,9%, pior que Itaú (-1,4%); em todo o período subiu 180%, contra 38,1% do Itaú."
+        "motivo": "Ação caiu 19,9% em 1 ano, mas subiu 180% no período total; o Itaú teve 38,1% e o Bradesco caiu 32,1% no mesmo período."
       },
       "clientes": {
-        "status": "atencao",
-        "motivo": "Reclamações procedentes são as menores entre os três, mas segurança e fraude somam 40,9% dos temas."
+        "status": "bom",
+        "motivo": "Reclamações procedentes no BCB caíram para 10,68 por milhão de clientes, muito abaixo do Itaú (43,2) e do Bradesco (57,23)."
       }
     },
-    "conselho": "Priorizar a segurança contra fraudes, tema de maior peso nas queixas, e manter o capital com folga conforme os ativos de risco crescem, sem perder a qualidade do atendimento.",
-    "gerado_em": "2026-12-25T01:45:35Z",
+    "conselho": "Priorizar a segurança contra fraudes, tema de 40,9% das queixas, e manter o crescimento de crédito com controle de risco e capital.",
+    "gerado_em": "2026-12-26T01:43:41Z",
     "modelo": "claude-haiku-5-5",
-    "dados_ate": "2026-12-25 01:45:27 UTC",
+    "dados_ate": "2026-12-26 01:43:36 UTC",
     "indicadores_hash": "0c813bd1cb46649c",
     "aviso": "Análise automática gerada por IA a partir dos dados do dashboard, para fins educacionais. Não é recomendação de investimento."
   },
