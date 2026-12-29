@@ -1,31 +1,31 @@
 {
-  "resumo": "O Nubank segue forte em 2025: a receita cresceu 37% para US$ 15,77 bi e o lucro subiu para US$ 2,87 bi, com margem de 18,2%. Os clientes chegaram a 131 milhões, e a folga de capital (Basileia de 16,57%, contra mínimo de 10,5%) é confortável. O ponto de atenção é que a ação caiu 19,9% no último ano, embora tenha subido 180% desde nov/2022.",
+  "resumo": "O Nubank segue forte: a receita cresceu 37% em 2025 e o lucro chegou a US$ 2,87 bilhões, com margem de 18,2%. O crescimento de clientes desacelerou para 14,7%, e a folga de capital caiu de 18,08% para 16,57%, ainda acima do mínimo de 10,5%. A Selic de 13,75% encarece o dinheiro e aumenta o risco de crédito.",
   "areas": {
     "crescimento": {
-      "status": "bom",
-      "motivo": "Clientes subiram 14,7% em 2025, chegando a 131 milhões, mas o ritmo caiu em relação aos 21,6% do ano anterior."
+      "status": "atencao",
+      "motivo": "Clientes somam 131 milhões, mas o crescimento caiu de 21,6% para 14,7% em um ano."
     },
     "rentabilidade": {
       "status": "bom",
-      "motivo": "Lucro líquido subiu de US$ 1,97 bi para US$ 2,87 bi e a margem líquida foi de 18,2%, acima dos 17,1% anteriores."
+      "motivo": "Lucro subiu de US$ 1,97 bi para US$ 2,87 bi e a margem líquida foi de 17,1% para 18,2%."
     },
     "capital": {
-      "status": "bom",
-      "motivo": "Basileia de 16,57% está 6,07 pontos acima do mínimo exigido de 10,5%, mas caiu ante 18,08% de um ano atrás."
+      "status": "atencao",
+      "motivo": "Basileia de 16,57% tem folga de 6,07 pontos sobre o mínimo, mas caiu desde 18,08% com ativos de risco +38,1%."
     },
     "mercado": {
       "status": "atencao",
-      "motivo": "Ação caiu 19,9% em 1 ano, mas subiu 180% no período total; o Itaú teve 38,1% e o Bradesco caiu 32,1% no mesmo período."
+      "motivo": "Ação caiu 21,1% em 1 ano, contra queda de 2,6% do Itaú, mas acumula alta de 176,2% no período total."
     },
     "clientes": {
       "status": "bom",
-      "motivo": "Reclamações procedentes no BCB caíram para 10,68 por milhão de clientes, muito abaixo do Itaú (43,2) e do Bradesco (57,23)."
+      "motivo": "Reclamações procedentes caíram para 10,68 por milhão de clientes, bem abaixo de Itaú (43,2) e Bradesco (57,23)."
     }
   },
-  "conselho": "Priorizar a segurança contra fraudes, tema de 40,9% das queixas, e manter o crescimento de crédito com controle de risco e capital.",
-  "gerado_em": "2026-12-26T01:43:41Z",
+  "conselho": "Priorizar a segurança contra fraudes, tema de 40,9% das queixas, e manter a folga de capital enquanto a carteira de crédito cresce 58%.",
+  "gerado_em": "2026-12-29T03:59:19Z",
   "modelo": "claude-haiku-5-5",
-  "dados_ate": "2026-12-26 01:43:36 UTC",
-  "indicadores_hash": "0c813bd1cb46649c",
+  "dados_ate": "2026-12-29 03:59:11 UTC",
+  "indicadores_hash": "8cf4c09e65dd5da2",
   "aviso": "Análise automática gerada por IA a partir dos dados do dashboard, para fins educacionais. Não é recomendação de investimento."
 }
